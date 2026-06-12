@@ -1,0 +1,12 @@
+.DS_Store
+*.log
+*.aux
+*.out
+*.toc
+*.nav
+*.snm
+*.vrb
+*.zip
+build/
+tmp/
+
